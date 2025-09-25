@@ -1,5 +1,8 @@
 ## Hey 👋, I'm Gustavo, a Fullstack Developer from Brazil!
 
+<a href="https://gut0todev.vercel.app/" target="_blank">
+  <img src="https://img.shields.io/badge/portfolio-%238A2BE2.svg?&style=for-the-badge&logo=vercel&logoColor=white" alt="portfolio" style="margin-bottom: 5px;" />
+</a>
 <a href="https://github.com/gut0to" target="_blank">
   <img src="https://img.shields.io/badge/github-%2324292e.svg?&style=for-the-badge&logo=github&logoColor=white" alt="github" style="margin-bottom: 5px;" />
 </a>
@@ -24,6 +27,7 @@ I love designing systems that are light yet powerful, distributed yet synchroniz
 - 🌱 I’m currently learning **TypeScript / FastAPI**  
 - ❓ Ask me about **Laravel**  
 - 📫 Reach me at **gugusimbr@gmail.com**  
+- 🌐 Check my portfolio: [gut0todev.vercel.app](https://gut0todev.vercel.app/)  
 
 <br/>
 
@@ -60,7 +64,6 @@ I love designing systems that are light yet powerful, distributed yet synchroniz
 </div>  
 
 <br/>
-
 
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=gut0to&&style=flat-square" align="center" />
